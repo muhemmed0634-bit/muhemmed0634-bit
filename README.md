@@ -1,6 +1,5 @@
-
 <h1 align="center">Hi 👋, I'm Muhemmed</h1>
-<h3 align="center">I am working on cybersecurity read group</h3>
+<h3 align="center">I am working on cybersecurity </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=muhemmed0634-bit&label=Profile%20views&color=0e75b6&style=flat" alt="muhemmed0634-bit" /> </p>
 
